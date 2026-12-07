@@ -121,7 +121,7 @@ freshbite-ai/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Chaman4211/freshbite-ai.git
+git clone https://github.com/arslannoor450/freshbite-ai.git
 cd freshbite-ai
 ```
 
