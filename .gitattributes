@@ -1,0 +1,2 @@
+models/ingredient_recognition/model.safetensors filter=lfs diff=lfs merge=lfs -text
+*.safetensors filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,16 @@
+{
+  "architecture": "convnext_clf_75",
+  "num_classes": 75,
+  "backbone": "convnext_tiny",
+  "pretrained": false,
+  "head": {
+    "type": "custom",
+    "hidden": 512,
+    "dropout": 0.3,
+    "attention": "cbam",
+    "pooling": "gem"
+  },
+  "input_size": [3, 640, 640],
+  "mean": [0.485, 0.456, 0.406],
+  "std": [0.229, 0.224, 0.225]
+}

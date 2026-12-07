@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+pydantic-settings
+pytest
+httpx
+ruff
+torch
+torchvision
+timm
+huggingface_hub
+safetensors
